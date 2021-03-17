@@ -1,7 +1,5 @@
 - [Home](./Home)
 - [FAQ](./FAQ)
-
-Legacy documentation (pre-Chrysalis Phase2):
 - [Configuration](./Configuration)
 - [Plugins](./Plugins)
 - [Tools](./Tools)
