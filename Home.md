@@ -4,7 +4,7 @@ You can find the HORNET docs [here](https://hornet.docs.iota.org/)
 
 ### Contribute
 
-You are very welcome to contribute to this wiki.
+You are very welcome to contribute to the HORNET docs.
 
 #### How to contribute:
 
